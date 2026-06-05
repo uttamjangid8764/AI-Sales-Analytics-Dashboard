@@ -159,12 +159,6 @@ csv_path = os.path.join(BASE_DIR, "sales_data.csv")
 
 # Ab is csv_path ko read karein
 df = pd.read_csv(csv_path, encoding="latin1")
-
-df = pd.read_csv(
-    "sales_data.csv",
-    encoding="latin1"
-)
-
 # ----------------------------
 # SIDEBAR
 # ----------------------------
