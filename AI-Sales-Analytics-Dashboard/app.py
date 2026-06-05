@@ -1,5 +1,16 @@
 import streamlit as st
 import pandas as pd
+import numpy as np
+import os   # optional but good
+
+# 👇 YAHAN PE ADD KARNA HAI (MOST IMPORTANT)
+file_path = os.path.join(os.path.dirname(__file__), "sales_data.csv")
+df = pd.read_csv(file_path, encoding="latin1")
+
+# ab niche tera code start hota hai
+st.title("Sales Dashboard")
+import streamlit as st
+import pandas as pd
 import plotly.express as px
 import numpy as np
 from sklearn.linear_model import LinearRegression
