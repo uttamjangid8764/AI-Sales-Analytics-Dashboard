@@ -149,6 +149,16 @@ st.caption(
 with st.spinner("🚀 Loading Dashboard..."):
     import time
     time.sleep(1)
+    import os
+import pandas as pd
+import streamlit as st
+
+# File ka exact absolute path nikalne ke liye
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+csv_path = os.path.join(BASE_DIR, "sales_data.csv")
+
+# Ab is csv_path ko read karein
+df = pd.read_csv(csv_path, encoding="latin1")
 
 df = pd.read_csv(
     "sales_data.csv",
